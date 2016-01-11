@@ -1,1 +1,4 @@
-Welcome to the shout wiki!
+# Shout wiki
+
+## Advanced configuration
+* [[Enabling HTTPS|enabling-https]] (recommended)
