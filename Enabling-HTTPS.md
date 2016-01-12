@@ -10,4 +10,4 @@ cd letsencrypt/
 
 Follow the instructions, and you should have your new certificate (remember to set an alarm for a few days before the date it tells you, to update your certificates).
 
-Finally, edit your shout config, enable HTTPS support, add the file "privkey.pem" as the key, and add the cert.pem as the certificate. (Bear in mind that Let's Encrypt will create your `/etc/letsencrypt` folder as root, so you might have to change the owner to the user that runs shout).
+Finally, edit your shout config, enable HTTPS support, add the file "privkey.pem" as the key, and add the "fullchain.pem" as the certificate. (Bear in mind that Let's Encrypt will create your `/etc/letsencrypt` folder as root, so you might have to change the owner to the user that runs shout).
