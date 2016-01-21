@@ -48,7 +48,7 @@ Packages will want to interact with Shout through the following parts of Shout:
 - Client-side
   - Emojis
   - Markdown support (or else)
-  - ?
+  - Define custom highlights to receive notifications about
 
 ## Deliverables
 
