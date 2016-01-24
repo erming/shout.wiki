@@ -19,12 +19,17 @@ One can also test a package behavior with other specific packages by running a b
 
 Packages will want to interact with Shout through the following parts of Shout:
 
-- Hook any message type from IRC *Details needed*
+- Hook any message type from IRC
+  - Read the entire message (all initial ones and any future ones), and replace parts of it
+  - This would need to allow printing of unescaped html, to be fully useful (need to figure out how to do this safely)
 - Hook any /command *Details needed*
 - Notifications (Having notifications showing on browser screens can actually be a package...)
 - Interact with configuration files
 - Add items to the settings page
+  - Types: checkbox, text
+  - Allow us to get the value when it changes and set the default value
 - Interact with the settings cookie
+  - This should probably not be direct, but if we have a wrapper around it, then it's just "settings storage"
 - ?
 
 ## Key considerations before we can start implementing
