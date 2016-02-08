@@ -15,6 +15,8 @@ For a global installation of shout, this should be:
 npm install -g shout-package-emoji
 ```
 
+*Actually, globally-installed packages cannot be required without some sort of rain dance (several dances available according to Google/StackOverflow)*
+
 For a local installation of shout (download the repository and run from there) this could be
 
 ```sh
