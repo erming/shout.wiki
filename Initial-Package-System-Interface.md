@@ -15,7 +15,7 @@ For a global installation of shout, this should be:
 npm install -g shout-package-emoji
 ```
 
-*Actually, globally-installed packages cannot be required without some sort of rain dance (several dances available according to Google/StackOverflow)*
+*Actually, globally-installed packages cannot be required without some sort of rain dance (several dances available according to Google/Stack Overflow)*
 
 For a local installation of shout (download the repository and run from there) this could be
 
@@ -34,6 +34,12 @@ packages: ["shout-package-emoji"]
 This should be automatically picked up based on the list of installed packages.
 
 - How do newly installed packages get picked up by the server or client?
+
+Useful things for this:
+- `npm list --depth 0 --parseable` returns absolute paths to installed npm packages (without their dependencies).
+- `npm list --depth 0 --json` returns a JSON of all the installed npm packages, including their version number (without their dependencies). To get a list of names, loop through all the keys contained in the `dependencies` property (`var names = Object.keys(list.dependencies)`).
+- To get this list programmatically, we can either invoke the CLI (`require('child_process').exec('npm ls --json', ...)` or use the programmatic API (`require('npm').commands.ls(args, [silent,] callback`) (see [this Stack Overflow thread](https://stackoverflow.com/questions/13981938/print-a-list-of-all-installed-node-js-modules)). While the second solution looks much nicer, I couldn't find official documentation about the programmatic API (weirdly, they took down [the API docs](https://docs.npmjs.com/api/install), and I don't know why!), and `npm` must be installed (with `npm install npm` or as part of the dependencies) to be available in a `require` statement.
+- `names.map((package) => { return require(package + '/package.json').keywords; });` returns the list of keywords for all available packages. This is how we can select npm packages that are actual Shout packages and that we should `require`.
 
 ## Technology
 
