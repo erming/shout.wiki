@@ -4,4 +4,3 @@ Canonical deployment method is [in documentation](http://shout-irc.com/docs/gett
 
 - Unofficial [YunoHost app](https://github.com/Kloadut/shout_ynh)
 - [OpenShift PaaS recipe](https://github.com/Kornagan/openshift-shoutirc)
-- [Ansible role using Supervisor to keep Shout running](https://github.com/astorije/ansible-role-shout)
