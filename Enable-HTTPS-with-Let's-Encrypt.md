@@ -1,4 +1,9 @@
-## HTTPS support with Let's Encrypt (recommended)
+---
+**If you are seeing message, this means that this page is not actively maintained anymore.**<br>
+**Please refer to [the wiki of The Lounge](https://github.com/thelounge/lounge/wiki/) for up-to-date information.**
+
+---
+
 
 To enable HTTPS in the easiest way, use [Let's Encrypt](https://letsencrypt.org/).
 
